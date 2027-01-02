@@ -9,7 +9,7 @@ This vulnerability was found during testing on [Synack](https://www.synack.com/)
 >TL;DR <br>
 >Image file upload functionality doesn't validate a file extension but validates Content-type and a content of a file. Application sets Content-type of HTTP response based on a file extension. Image, containing PHP code and a file extension set to .php, was uploaded and allowed remote code execution.
 
-An application had image file upload functionality and was written in PHP. I started testing for [unrestricted file upload](https://owasp.org/www-community/vulnerabilities/Unrestricted_File_Upload), knowing a good starting point is the OWASP Testing Guide. As always, I read responses from the server, analysed them and got the following information:
+An application had image file upload functionality and was written in PHP. I started testing for [unrestricted file upload](https://community.owasp.org/vulnerabilities/Unrestricted_File_Upload), knowing a good starting point is the OWASP Testing Guide. As always, I read responses from the server, analysed them and got the following information:
 
 - When a file sent to the server is verified against Content-type and file header, only images are allowed
 - A file can have any extension you like, extension defines Content-type of HTTP response sent by the server
