@@ -34,6 +34,13 @@ linkedin_username: lwierzbicki
 github_username: lwierzbicki
 twitter_username: v13rs8a
 
+# ── Post freshness ───────────────────────────────────────────────────────────
+# Posts may set `last_modified_at` in front matter (same format as `date`).
+# jekyll-seo-tag emits it as JSON-LD dateModified, _layouts/post.html shows it
+# as "Updated", and sitemap.xml uses it for <lastmod>; without it all three
+# fall back to `date`. Bump it by hand whenever a post's content changes — the
+# jekyll-last-modified-at plugin does not run on the GitHub Pages build.
+
 # ── Analytics (GA4, consent-gated, production only) ──────────────────────────
 # Rendered only when set AND jekyll.environment == 'production', and only after
 # the visitor accepts (see _includes/google-analytics.html). This is the labs
